@@ -1,0 +1,8 @@
+{
+  "name": "HELVETICA Studio",
+  "description": "Premium e-commerce and lookbook generation platform for the HELVETICA running brand, powered by AI analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
